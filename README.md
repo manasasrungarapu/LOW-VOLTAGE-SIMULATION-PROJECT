@@ -18,4 +18,4 @@ iv.Excuted 3 required validation tests ( 1 real record + 2 clearly labled synthe
 
 i.Uses an idealised DC linear model ( ignored temperature drift , wire resistance,power ratings , reactive/AC effects and worst case tolerance corners
 
-ii.Educational upper limits ( 24v DC , 10     tolerance ) are chosen not safety limits
+ii.Educational upper limits ( 24v DC , 10% tolerance ) are chosen not safety limits
