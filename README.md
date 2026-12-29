@@ -1,5 +1,3 @@
-#Define-requirements
-
 SWYNEX TECHNOLOGY INTERN (ID-SWX-2026-007617)
 
 Task 01 — Define Requirements (Low-Voltage Circuit Simulation)
