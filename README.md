@@ -1,4 +1,6 @@
-# SWYNEX-Define-requirements-internship-Project-(ID-SWX-2026-007617)
+#Define-requirements
+
+SWYNEX TECHNOLOGY INTERN (ID-SWX-2026-007617)
 
 Task 01 — Define Requirements (Low-Voltage Circuit Simulation)
 Educational Practice Notice: This work uses synthetic, fictional practice data provided in practice-data.csv and data-dictionary.csv. It is strictly for educational simulation purposes—not clinical, construction, or physical safety guidance, and simulated values must not be treated as validated hardware design or experimental evidence. No credentials or personal data are included.
